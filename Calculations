@@ -17,11 +17,11 @@ print("Subtraction = ",result)
 a = int(input("Enter first number:")) 
 b = int(input("Enter second number:")) 
 result = a*b
-print("Multiplication = ",result))
+print("Multiplication = ",result)
 
 4) Division
 
 a = int(input("Enter first number:")) 
 b = int(input("Enter second number:")) 
 result = a/b
-print("Division = ",result)) 
+print("Division = ",result)
